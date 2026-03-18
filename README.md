@@ -4,13 +4,13 @@ Uma API REST Simples e Educativa para simular o processamento de pagamentos. Des
 
 ## 🚀 Funcionalidades
 
-- **Processamento de Pagamento**: Endpoint `POST` para criar transações.
-- **Listagem de Histórico**: Endpoint `GET` para visualizar todos os pagamentos (em memória).
-- **Busca por Parâmetro**: Filtragem por nome (`holderName`) via Query Params.
-- **Estorno (Refund)**: Endpoint `PUT` para mudar o status de uma transação.
-- **Cancelamento**: Endpoint `DELETE` para remover um registro.
-- **Segurança**: Simulação de autenticação via header `x-api-key`.
-- **Validação**: Verificação de limites de valor e integridade de dados (CVV).
+- **Dashboard Moderno**: Interface web completa para gerenciar pagamentos no navegador.
+- **Processamento de Pagamento**: Formulário interativo com validações em tempo real.
+- **Listagem de Histórico**: Tabela dinâmica com atualização automática.
+- **Ações Rápidas**: Botões para **Estorno** e **Exclusão** direto na interface.
+- **Gerenciamento de Auth**: Campo para configurar a API Key na própria página.
+- **Feedback Visual**: Notificações (toasts) e indicadores de status do servidor.
+- **Segurança & Validação**: Verificação de limites e integridade de dados.
 
 ## 🛠️ Tecnologias
 
@@ -29,6 +29,9 @@ Uma API REST Simples e Educativa para simular o processamento de pagamentos. Des
     node server.js
     ```
     *O servidor rodará em `http://localhost:3000`*
+
+4.  **Acesse no Navegador**:
+    Abra o seu navegador e acesse: [http://localhost:3000](http://localhost:3000)
 
 ## 📖 Documentação da API
 
